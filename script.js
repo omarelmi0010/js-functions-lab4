@@ -1,4 +1,4 @@
-funciton greet(name) {
+function greet(name) {
     return "Hello, " + name;
 
 }
@@ -10,7 +10,7 @@ function addNumbers(numb1, numb2) {
 console.log(addNumbers(5, 7));
 
 let x= 10;
-function change() {
+function changeValue() {
     let x = 20;
     console.log("Inside function: ", x);
 }
